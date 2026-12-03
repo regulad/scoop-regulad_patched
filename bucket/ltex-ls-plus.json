@@ -1,7 +1,7 @@
 {
-    "version": "19.0.1-pr233.pr234-20261203.150828-1",
-    "description": "ltex-ls-plus with regulad's unmerged pull requests 233 and 234, and its ltex-cli-plus with lsp-cli-plus's 68, 70, 71 and 72: LanguageTool's grammar, style and spelling checks for Markdown, MDX, LaTeX and other markup",
-    "homepage": "https://github.com/regulad/ltex-ls-plus/tree/combo/233-234",
+    "version": "19.0.1-pr233.pr234.pr237.pr238-20261203.224514-1",
+    "description": "ltex-ls-plus with regulad's unmerged pull requests 233, 234, 237 and 238, and its ltex-cli-plus with lsp-cli-plus's 68, 70, 71 and 72: LanguageTool's grammar, style and spelling checks for Markdown, MDX, LaTeX and other markup",
+    "homepage": "https://github.com/regulad/ltex-ls-plus/tree/combo/233-234-237-238",
     "license": "MPL-2.0,LGPL-2.1-or-later,GPL-2.0-only WITH Classpath-exception-2.0",
     "notes": [
         "It stands in for the ltex-ls-plus of other buckets, with the same commands, so uninstall that one",
@@ -11,12 +11,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://repo.regulad.xyz/repository/maven-snapshots/org/bsplines/ltexls-plus/19.0.1-pr233.pr234-SNAPSHOT/ltexls-plus-19.0.1-pr233.pr234-20261203.150828-1-windows-x64.zip",
-            "hash": "2d8c7369e3a8e04f91ea5203fd19832e875176047fd26db5552caa263b49190c"
+            "url": "https://repo.regulad.xyz/repository/maven-snapshots/org/bsplines/ltexls-plus/19.0.1-pr233.pr234.pr237.pr238-SNAPSHOT/ltexls-plus-19.0.1-pr233.pr234.pr237.pr238-20261203.224514-1-windows-x64.zip",
+            "hash": "6d2c317fd3f41f60195b3fd14fea83eb2002429febe18de02a64797938cfe5d5"
         },
         "arm64": {
-            "url": "https://repo.regulad.xyz/repository/maven-snapshots/org/bsplines/ltexls-plus/19.0.1-pr233.pr234-SNAPSHOT/ltexls-plus-19.0.1-pr233.pr234-20261203.150828-1-windows-aarch64.zip",
-            "hash": "3906121d4d0b5142b5d30abef0555a791222a8d9a2d0d87fde7f047c0d43f42e"
+            "url": "https://repo.regulad.xyz/repository/maven-snapshots/org/bsplines/ltexls-plus/19.0.1-pr233.pr234.pr237.pr238-SNAPSHOT/ltexls-plus-19.0.1-pr233.pr234.pr237.pr238-20261203.224514-1-windows-aarch64.zip",
+            "hash": "3014c111191439a40fb141650b77962dd0abd08b4000d0fefcd22154adfc964c"
         }
     },
     "extract_dir": "ltex-ls-plus-19.0.1-alpha",
@@ -25,17 +25,17 @@
         "bin\\ltex-ls-plus.bat"
     ],
     "checkver": {
-        "url": "https://repo.regulad.xyz/repository/maven-snapshots/org/bsplines/ltexls-plus/19.0.1-pr233.pr234-SNAPSHOT/maven-metadata.xml",
+        "url": "https://repo.regulad.xyz/repository/maven-snapshots/org/bsplines/ltexls-plus/19.0.1-pr233.pr234.pr237.pr238-SNAPSHOT/maven-metadata.xml",
         "regex": "<timestamp>([\\d.]+)</timestamp>\\s*<buildNumber>(\\d+)</buildNumber>",
-        "replace": "19.0.1-pr233.pr234-${1}-${2}"
+        "replace": "19.0.1-pr233.pr234.pr237.pr238-${1}-${2}"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://repo.regulad.xyz/repository/maven-snapshots/org/bsplines/ltexls-plus/19.0.1-pr233.pr234-SNAPSHOT/ltexls-plus-$version-windows-x64.zip"
+                "url": "https://repo.regulad.xyz/repository/maven-snapshots/org/bsplines/ltexls-plus/19.0.1-pr233.pr234.pr237.pr238-SNAPSHOT/ltexls-plus-$version-windows-x64.zip"
             },
             "arm64": {
-                "url": "https://repo.regulad.xyz/repository/maven-snapshots/org/bsplines/ltexls-plus/19.0.1-pr233.pr234-SNAPSHOT/ltexls-plus-$version-windows-aarch64.zip"
+                "url": "https://repo.regulad.xyz/repository/maven-snapshots/org/bsplines/ltexls-plus/19.0.1-pr233.pr234.pr237.pr238-SNAPSHOT/ltexls-plus-$version-windows-aarch64.zip"
             }
         }
     }
