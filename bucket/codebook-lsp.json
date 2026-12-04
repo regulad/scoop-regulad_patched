@@ -1,0 +1,39 @@
+{
+    "version": "0.4.1-pr154.project-relative.20261204162759",
+    "description": "codebook-lsp with regulad's port of blopker/codebook#154, word lists from local files as dictionaries, and relative_to = \"project\" for them: Codebook, a spell checker for code that checks the names a program defines, its comments and its strings, from the command line (codebook-lsp lint) or as a language server (codebook-lsp serve)",
+    "homepage": "https://github.com/regulad/codebook/tree/combo/154-project-relative",
+    "license": "MIT",
+    "notes": [
+        "It stands in for the codebook-lsp of other buckets, with the same command, so uninstall that one",
+        "first. The x64 build needs an x86-64-v3 CPU."
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/regulad/codebook/releases/download/v0.4.1-pr154.project-relative.20261204162759/codebook-lsp-x86_64-pc-windows-msvc.zip",
+            "hash": "ada27a3ac384974a48b016c4783776af66462d61e4b9eb908033df23cdd170c5"
+        },
+        "arm64": {
+            "url": "https://github.com/regulad/codebook/releases/download/v0.4.1-pr154.project-relative.20261204162759/codebook-lsp-aarch64-pc-windows-msvc.zip",
+            "hash": "383458376f002260a6b7164b6acea0953c56e08c6075b455dece728dc0107737"
+        }
+    },
+    "bin": "codebook-lsp.exe",
+    "checkver": {
+        "url": "https://api.github.com/repos/regulad/codebook/releases/latest",
+        "jsonpath": "$.tag_name",
+        "regex": "v([\\w.-]+)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/regulad/codebook/releases/download/v$version/codebook-lsp-x86_64-pc-windows-msvc.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/regulad/codebook/releases/download/v$version/codebook-lsp-aarch64-pc-windows-msvc.zip"
+            }
+        },
+        "hash": {
+            "url": "$url.sha256"
+        }
+    }
+}
