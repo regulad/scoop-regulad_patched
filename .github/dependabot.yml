@@ -1,4 +1,5 @@
-# Dependabot keeps the GitHub Actions the workflows use current, Excavator's ScoopInstaller/GithubActions among them.
+# Dependabot keeps the GitHub Actions the workflows use current, Excavator's ScoopInstaller/GithubActions among them,
+# and the pre-commit hook's revision (.pre-commit-config.yaml).
 # The bucket's manifests aren't its business: Excavator updates them from each app's own releases.
 #
 # Minor and patch updates come in one PR a week, and each major as a PR of its own. Each waits for Parker to merge it:
@@ -19,4 +20,19 @@ updates:
       default-days: 14
     groups:
       actions:
+        update-types: ["minor", "patch"]
+
+  - package-ecosystem: "pre-commit"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "05:00"
+      timezone: "America/New_York"
+    cooldown:
+      default-days: 14
+    # The shared settings (regulad/.github) delete any label they don't list.
+    labels: ["dependencies"]
+    groups:
+      pre-commit:
         update-types: ["minor", "patch"]
