@@ -13,3 +13,7 @@ Software as its own projects release it is in
 scoop bucket add regulad_patched https://github.com/regulad/scoop-regulad_patched
 scoop install regulad_patched/<manifest>
 ```
+
+<!--AI_USAGE_DISCLOSED-->
+Anthropic's Claude Code using the model Claude Opus 5.5 was used to accelerate
+the iteration of this project.
